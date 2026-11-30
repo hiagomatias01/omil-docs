@@ -1,5 +1,5 @@
-// Cache offline - versao 99b91a473be9
-var CACHE = "qrdocs-99b91a473be9";
+// Cache offline - versao 7351fed8d1e5
+var CACHE = "qrdocs-7351fed8d1e5";
 
 self.addEventListener("install", function () {
   self.skipWaiting();
